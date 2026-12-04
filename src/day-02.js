@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-const {log, readLines, sum, split, unique} = require("./common");
+const {log, readLines} = require("./common");
 
 /* * * * * * * *
  * * DAY  02 * *

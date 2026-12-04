@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-const {log, sum, readCharArrays, toNumber} = require("./common");
+const {log, readCharArrays} = require("./common");
 
 /* * * * * * * *
  * * DAY  03 * *

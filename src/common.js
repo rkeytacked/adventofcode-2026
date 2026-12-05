@@ -20,8 +20,8 @@ function toNumber(val) {
     return Number(val);
 }
 
-function split(regex, mapValue = x => x) {
-    return line => line.split(regex).map(mapValue);
+function split(regex, mapValue = x => x, filter = x => x) {
+    return line => line.split(regex).filter(filter).map(mapValue);
 }
 
 function shiftUntil(arr, condition = x => !x, mapValue = x => x) {
